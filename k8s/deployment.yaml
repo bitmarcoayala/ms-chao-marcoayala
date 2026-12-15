@@ -18,8 +18,8 @@ spec:
     spec:
       containers:
         - name: ms-chao
-          # El pipeline reemplaza este tag por el SHA del commit con "oc set image".
-          image: marcoayala/ms-chao:latest
+          # Tag generado por el pipeline (SHA del commit). El pipeline lo actualiza con "oc set image".
+          image: marcoayala/ms-chao-imagen:b54317c320b04bb978697f681072a6f5def4b846
           envFrom:
             - configMapRef:
                 name: ms-chao-config
