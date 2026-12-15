@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: ms-chao-config
+data:
+  APP_NAME: ms-chao
+  APP_ENV: production
